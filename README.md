@@ -9,7 +9,7 @@ Derin Öğrenme dersi dönem projesi kapsamında geliştirilen bu uygulama; ara�
 
 ---
 
-## 📊 1. Veri Seti ve Ön İşleme (Slayt 1–2 İçin)
+## 📊 1. Veri Seti ve Ön İşleme 
 * **Kaynak:** Roboflow Universe (`Car Dashboard Icons` — 10 Sınıf, toplam **5.392** etiketli ikon).
 * **Sınıf Dengesi:** Her sınıfta 503–573 arası örnek bulunmakta olup sınıf dengesizliği (*class imbalance*) yoktur.
 * **Veri Ayrımı (Fotoğraf bazlı, sızıntısız):** Eğitim: **4.252** | Doğrulama: **561** | Test: **579**
@@ -27,7 +27,7 @@ Açık kaynak veri setlerindeki düz renkli arka planlar ile gerçek araçlardak
 
 ---
 
-## 🧠 2. Mimari Karşılaştırması ve Sonuçlar (Slayt 7–8 İçin)
+## 🧠 2. Mimari Karşılaştırması ve Sonuçlar
 
 | Model Mimarisi | Yaklaşım | Kayıp Fonk. / Optimizasyon | Test Accuracy | Test Macro F1 |
 | :--- | :--- | :--- | :---: | :---: |
@@ -42,14 +42,14 @@ Açık kaynak veri setlerindeki düz renkli arka planlar ile gerçek araçlardak
 
 ---
 
-## 🔍 3. Açıklanabilir Yapay Zeka — Grad-CAM (Slayt 9 İçin)
+## 🔍 3. Açıklanabilir Yapay Zeka — Grad-CAM
 Modelin karar verirken kadran çizgilerine veya arka plana değil, doğrudan yanan ikaz ışığına odaklandığı **Grad-CAM** ısı haritalarıyla kanıtlanmıştır:
 
 ![Grad-CAM Analizi](outputs/gradcam_kanit.png)
 
 ---
 
-## 🚀 Kurulum ve Canlı Demo (Slayt 9–10)
+## 🚀 Kurulum ve Canlı Demo
 1. Bağımlılıkları yükleyin: `pip install -r requirements.txt`
 2. `Derin Ogrenme.ipynb` dosyasını Google Colab (T4 GPU) üzerinde çalıştırın (veya `models/best_MobileNetV2_RealDash.pth` ağırlığını yükleyin).
 3. Son hücredeki **Gradio** arayüzüne gerçek bir kadran fotoğrafı yükleyerek canlı arıza analizini test edin.
