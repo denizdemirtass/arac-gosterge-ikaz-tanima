@@ -16,7 +16,7 @@ Derin Öğrenme dersi dönem projesi kapsamında geliştirilen bu uygulama; ara�
 
 ![Örnek İkonlar](outputs/ornek_ikonlar.png)
 
-### Sentetik Perspektif, Parlama ve Gerçekçi Siyah Kadran Simülasyonu (Slayt 5–6 İçin)
+### Sentetik Perspektif, Parlama ve Gerçekçi Siyah Kadran Simülasyonu
 Açık kaynak veri setlerindeki düz renkli arka planlar ile gerçek araçlardaki koyu kadranlar arasındaki alan farkını (*domain gap*) ve renk ezberini çözmek için:
 1. **`RealisticDarkDashboardTransform`:** Yapay arka planları gerçekçi siyah kadrana, LED ışık halesine ve beyaz hız/devir çizgilerine dönüştürür.
 2. **`SyntheticDashboardGlare` & `RandomPerspective`:** Kadran camı parlaması ve çekim açısı bozulmasını simüle eder.
